@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.hariporter.smoothcreeper.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlockLootToolMixin",
+    "MobDecayDefaultMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

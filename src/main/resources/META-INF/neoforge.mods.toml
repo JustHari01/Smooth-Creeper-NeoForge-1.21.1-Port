@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="smoothcreeper"
+version="1.0.1-alpha.1"
+displayName="Smooth Creeper (Unofficial NeoForge Port)"
+authors="ThePotatoArchivist (original), Hari_Porter (unofficial NeoForge adaptation)"
+displayURL="https://modrinth.com/mod/smooth-creeper/version/nvX5N97X"
+description="Direct Creeper explosions apply Silk Touch to native block drops. If unset, mobExplosionDropDecay defaults off for all mob explosions; existing rule values remain."
+[[dependencies.smoothcreeper]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.smoothcreeper]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="smooth-creeper.mixins.json"

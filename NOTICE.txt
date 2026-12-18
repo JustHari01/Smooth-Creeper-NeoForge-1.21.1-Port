@@ -1,0 +1,11 @@
+Unofficial, AI-assisted NeoForge adaptation of Smooth Creeper.
+Copyright (c) 2025 ThePotatoArchivist, MIT. Full original notice bundled.
+Original release: https://modrinth.com/mod/smooth-creeper/version/nvX5N97X
+Independently matched source: https://github.com/ThePotatoArchivist/SmoothCreeper/tree/1cee0f41236120daac5d612324750a26ff79a814
+Direct Creeper explosions supply a Silk Touch tool only to native drop loot,
+not actual inventory or blast geometry, radius, or explosion protections.
+Native mobExplosionDropDecay defaults to false for *all mob explosions* if
+the world has no explicit stored value. Existing saved/current values and the
+native TNT/block defaults remain unchanged. An operator may set the standard
+gamerule back to true to restore chance-based loss for mob explosions.
+No upstream icon, external library, new config or simulated explosion code.
